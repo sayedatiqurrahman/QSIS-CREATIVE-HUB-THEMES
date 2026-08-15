@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123">
+  <defs>
+    <linearGradient id="ha" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e40af"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="794" height="1123" fill="#ffffff"/>
+  <rect width="794" height="130" fill="url(#ha)"/>
+  <text x="56" y="52" font-family="Arial,sans-serif" font-size="13" letter-spacing="5" fill="#ffffff" opacity="0.85">INTERNATIONAL ISLAMIC UNIVERSITY CHITTAGONG</text>
+  <text x="56" y="92" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Department of Qur'anic Sciences and Islamic Studies</text>
+  <rect x="0" y="130" width="794" height="8" fill="#f59e0b"/>
+  <rect x="56" y="200" width="150" height="32" rx="16" fill="#dbeafe"/>
+  <text x="131" y="221" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#1e40af">ASSIGNMENT</text>
+  <text x="56" y="286" font-family="Arial,sans-serif" font-size="36" font-weight="bold" fill="#111827">The Significance of Sunnah</text>
+  <text x="56" y="330" font-family="Arial,sans-serif" font-size="36" font-weight="bold" fill="#111827">in Islamic Jurisprudence</text>
+  <text x="56" y="360" font-family="Arial,sans-serif" font-size="14" fill="#6b7280">CSE-101 | Islamic Studies</text>
+  <rect x="56" y="400" width="682" height="210" rx="14" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="86" y="440" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" font-weight="bold" fill="#2563eb">SUBMITTED BY</text>
+  <text x="86" y="492" font-family="Arial,sans-serif" font-size="16" fill="#6b7280">Name</text>
+  <text x="738" y="492" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111827">Md. Abdur Rahman</text>
+  <line x1="86" y1="510" x2="708" y2="510" stroke="#e5e7eb" stroke-dasharray="4 3"/>
+  <text x="86" y="545" font-family="Arial,sans-serif" font-size="16" fill="#6b7280">ID</text>
+  <text x="738" y="545" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111827">Q233099</text>
+  <line x1="86" y1="563" x2="708" y2="563" stroke="#e5e7eb" stroke-dasharray="4 3"/>
+  <text x="86" y="598" font-family="Arial,sans-serif" font-size="16" fill="#6b7280">Submitted to</text>
+  <text x="738" y="598" text-anchor="end" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111827">Dr. Aminul Islam</text>
+  <rect x="0" y="1060" width="794" height="63" fill="#111827"/>
+  <text x="56" y="1096" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">Fall 2025</text>
+  <text x="738" y="1096" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">December 2026</text>
+</svg>

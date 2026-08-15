@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "defaultPageSize": "a4",
+  "themes": [
+    {
+      "id": "thesis-english",
+      "name": "Thesis English",
+      "subtitle": "Classic academic thesis cover",
+      "description": "A formal English thesis cover page with the IIUC identity, title, candidate, supervisor and year.",
+      "language": "english",
+      "categories": ["thesis"],
+      "preview": "themes/thesis-english/preview.svg",
+      "html": "themes/thesis-english/design.html",
+      "pageSize": "a4"
+    },
+    {
+      "id": "thesis-arabic",
+      "name": "Thesis Arabic",
+      "subtitle": "غلاف رسالة أكاديمية",
+      "description": "Arabic RTL thesis cover page with university identity, thesis title, candidate and supervisor.",
+      "language": "arabic",
+      "categories": ["thesis"],
+      "preview": "themes/thesis-arabic/preview.svg",
+      "html": "themes/thesis-arabic/design.html",
+      "pageSize": "a4"
+    },
+    {
+      "id": "assignment-a-english",
+      "name": "Assignment Design A (English)",
+      "subtitle": "Modern header-bar assignment cover",
+      "description": "English assignment cover with a bold header band, course info and a clean field grid.",
+      "language": "english",
+      "categories": ["assignment"],
+      "preview": "themes/assignment-a-english/preview.svg",
+      "html": "themes/assignment-a-english/design.html",
+      "pageSize": "a4"
+    },
+    {
+      "id": "assignment-a-arabic",
+      "name": "Assignment Design A (Arabic)",
+      "subtitle": "غلاف واجب عربي",
+      "description": "Arabic RTL assignment cover with a bold header band, course info and a clean field grid.",
+      "language": "arabic",
+      "categories": ["assignment"],
+      "preview": "themes/assignment-a-arabic/preview.svg",
+      "html": "themes/assignment-a-arabic/design.html",
+      "pageSize": "a4"
+    },
+    {
+      "id": "assignment-b-english",
+      "name": "Assignment Design B (English)",
+      "subtitle": "Minimal framed assignment cover",
+      "description": "Minimal English assignment cover framed by a double border, centred typography.",
+      "language": "english",
+      "categories": ["assignment"],
+      "preview": "themes/assignment-b-english/preview.svg",
+      "html": "themes/assignment-b-english/design.html",
+      "pageSize": "a4"
+    },
+    {
+      "id": "assignment-b-arabic",
+      "name": "Assignment Design B (Arabic)",
+      "subtitle": "غلاف واجب بسيط",
+      "description": "Minimal Arabic RTL assignment cover framed by a double border, centred typography.",
+      "language": "arabic",
+      "categories": ["assignment"],
+      "preview": "themes/assignment-b-arabic/preview.svg",
+      "html": "themes/assignment-b-arabic/design.html",
+      "pageSize": "a4"
+    }
+  ]
+}

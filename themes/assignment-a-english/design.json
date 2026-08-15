@@ -1,0 +1,18 @@
+{
+  "id": "assignment-a-english",
+  "name": "Assignment Design A (English)",
+  "language": "english",
+  "categories": ["assignment"],
+  "pageSize": "a4",
+  "fields": [
+    { "type": "university_name", "label": "University Name" },
+    { "type": "department", "label": "Department" },
+    { "type": "assignment_title", "label": "Assignment Title" },
+    { "type": "course_code", "label": "Course Code" },
+    { "type": "student_name", "label": "Student Name" },
+    { "type": "student_id", "label": "Student ID" },
+    { "type": "teacher_name", "label": "Teacher Name" },
+    { "type": "semester_year", "label": "Semester / Year" },
+    { "type": "submission_date", "label": "Submission Date" }
+  ]
+}

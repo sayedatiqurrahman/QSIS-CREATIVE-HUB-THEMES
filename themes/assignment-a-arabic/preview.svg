@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123">
+  <defs>
+    <linearGradient id="hb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e40af"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="794" height="1123" fill="#ffffff"/>
+  <rect width="794" height="130" fill="url(#hb)"/>
+  <text x="738" y="52" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="15" letter-spacing="2" fill="#ffffff" opacity="0.85">الجامعة الإسلامية العالمية تشيتاغونغ</text>
+  <text x="738" y="92" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="21" font-weight="bold" fill="#ffffff">قسم العلوم القرآنية والدراسات الإسلامية</text>
+  <rect x="0" y="130" width="794" height="8" fill="#f59e0b"/>
+  <rect x="588" y="200" width="150" height="32" rx="16" fill="#dbeafe"/>
+  <text x="663" y="221" text-anchor="middle" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="14" font-weight="bold" fill="#1e40af">واجب</text>
+  <text x="738" y="286" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="36" font-weight="bold" fill="#111827">أهمية السنة في الفقه الإسلامي</text>
+  <text x="738" y="360" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="14" fill="#6b7280">CSE-101 | الدراسات الإسلامية</text>
+  <rect x="56" y="400" width="682" height="210" rx="14" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="708" y="440" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="13" letter-spacing="3" font-weight="bold" fill="#2563eb">مقدّم من</text>
+  <text x="86" y="492" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" fill="#6b7280">الاسم</text>
+  <text x="56" y="492" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" font-weight="bold" fill="#111827">محمد عبد الرحمن</text>
+  <line x1="86" y1="510" x2="708" y2="510" stroke="#e5e7eb" stroke-dasharray="4 3"/>
+  <text x="86" y="545" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" fill="#6b7280">الرقم الجامعي</text>
+  <text x="56" y="545" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" font-weight="bold" fill="#111827">Q233099</text>
+  <line x1="86" y1="563" x2="708" y2="563" stroke="#e5e7eb" stroke-dasharray="4 3"/>
+  <text x="86" y="598" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" fill="#6b7280">مقدّم إلى</text>
+  <text x="56" y="598" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="16" font-weight="bold" fill="#111827">د. أمين الإسلام</text>
+  <rect x="0" y="1060" width="794" height="63" fill="#111827"/>
+  <text x="738" y="1096" text-anchor="end" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="13" fill="#ffffff">خريف 2025</text>
+  <text x="56" y="1096" font-family="'Segoe UI','Traditional Arabic',sans-serif" font-size="13" fill="#ffffff">ديسمبر 2026</text>
+</svg>

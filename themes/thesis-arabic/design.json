@@ -1,0 +1,19 @@
+{
+  "id": "thesis-arabic",
+  "name": "Thesis Arabic",
+  "language": "arabic",
+  "categories": ["thesis"],
+  "pageSize": "a4",
+  "dir": "rtl",
+  "fields": [
+    { "type": "university_name", "label": "اسم الجامعة" },
+    { "type": "department", "label": "القسم" },
+    { "type": "thesis_title", "label": "عنوان الرسالة" },
+    { "type": "degree_name", "label": "الدرجة العلمية" },
+    { "type": "student_name", "label": "اسم الطالب" },
+    { "type": "student_id", "label": "الرقم الجامعي" },
+    { "type": "supervisor_name", "label": "اسم المشرف" },
+    { "type": "semester_year", "label": "السنة الدراسية" },
+    { "type": "submission_date", "label": "تاريخ التسليم" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "assignment-b-arabic",
+  "name": "Assignment Design B (Arabic)",
+  "language": "arabic",
+  "categories": ["assignment"],
+  "pageSize": "a4",
+  "dir": "rtl",
+  "fields": [
+    { "type": "university_name", "label": "اسم الجامعة" },
+    { "type": "assignment_title", "label": "عنوان الواجب" },
+    { "type": "course_code", "label": "رمز المقرر" },
+    { "type": "student_name", "label": "اسم الطالب" },
+    { "type": "student_id", "label": "الرقم الجامعي" },
+    { "type": "course_title", "label": "اسم المقرر" },
+    { "type": "teacher_name", "label": "اسم المدرس" },
+    { "type": "semester_year", "label": "الفصل / السنة" },
+    { "type": "submission_date", "label": "تاريخ التسليم" }
+  ]
+}
